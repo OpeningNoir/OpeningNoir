@@ -35,6 +35,8 @@ export const darkTheme = createTheme({
       fontWeight: 600,
       letterSpacing: '-0.02em',
       color: '#e0e0e0',
+      // Bronze full stop on every page title, echoing the logo's core.
+      '&::after': { content: '"."', color: '#8b7355' },
     },
     h3: {
       fontSize: '1.3rem',
@@ -63,6 +65,22 @@ export const darkTheme = createTheme({
     },
   },
   components: {
+    MuiCssBaseline: {
+      styleOverrides: {
+        '::selection': { background: '#8b7355', color: '#0a0a0a' },
+        html: { scrollbarColor: '#2a2a2a #0a0a0a', scrollbarWidth: 'thin' },
+        '::-webkit-scrollbar': { width: 8, height: 8 },
+        '::-webkit-scrollbar-track': { background: '#0a0a0a' },
+        '::-webkit-scrollbar-thumb': { background: '#2a2a2a', borderRadius: 4 },
+        '::-webkit-scrollbar-thumb:hover': { background: '#5e4d38' },
+        body: {
+          // Faint bronze light from the top of the page.
+          backgroundImage:
+            'radial-gradient(ellipse 80% 50% at 50% -10%, rgba(139, 115, 85, 0.07), transparent)',
+          backgroundAttachment: 'fixed',
+        },
+      },
+    },
     MuiButton: {
       styleOverrides: {
         root: {
