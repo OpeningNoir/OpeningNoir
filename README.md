@@ -8,7 +8,7 @@
 
 ```
 ~ $ whoami
-mohammed tamimi — systems engineer, france
+mohammed tamimi ~ systems engineer
 ```
 
 <br/>
